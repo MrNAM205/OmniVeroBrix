@@ -1,0 +1,1 @@
+This is a test file for the ingestion engine. It contains the word property.
